@@ -10,6 +10,8 @@ As aulas de 10/08, 12/08 e 17/08 não foram realizadas. O curso inicia em 19/08.
 
 **Ajuste de 18/11.** A prova escrita foi aplicada em 11/11, online, no Multiprova. A prova de reposição continua em **02/12** e segue o mesmo formato: online, no Multiprova, disponível de 02/12, 10:00, a 03/12, 10:00 (janela de 24 horas), com 50 minutos a partir do início; não há aula no laboratório nesse dia. A aula de 18/11 foi cancelada por motivo de saúde do professor; a parte 2 do conteúdo da Sprint 2, prevista em vídeo, será publicada no SIGAA até **20/11** (sexta). As *daily meetings* de 23 e 25/11 e a entrega final de 30/11 estão mantidas. Correção: em 26 e 28/10 não houve aula; o conteúdo presencial da Sprint 2 foi dado em 03/11, e a aula extra de reposição registrada no SIGAA nessa data corresponde ao vídeo da parte 2.
 
+**Ajuste de 02/12.** A prova de reposição foi adiada em um dia, por motivo de saúde do professor: fica disponível de **03/12 (quinta), 10:00, a 04/12 (sexta), 10:00**, online, no Multiprova, com 15 questões e **35 minutos** a partir do início. O cronômetro não pausa depois de iniciada a prova.
+
 ---
 
 ## Legenda
@@ -44,7 +46,7 @@ Todos os grupos participam da *daily meeting* em todas as sprints, exceto na Spr
 | Sprint 1 | 14/09 a 16/10 | Serviço de CRUD em Ktor ou Quarkus | 28 e 30/09, online | 16/10 |
 | Sprint 2 (final) | 01/11 a 30/11, com o conteúdo em 03/11 e em vídeo (parte 2 até 20/11) | Serviço Go, gRPC e implantação | 23 e 25/11, online | 30/11 |
 | Prova escrita | 11/11, online | Sprints 0 e 1 | — | — |
-| Prova de reposição | 02/12 | Sprints 0 a 2, cumulativa e opcional | — | — |
+| Prova de reposição | 03 e 04/12 | Sprints 0 a 2, cumulativa e opcional | — | — |
 
 ---
 
@@ -84,7 +86,7 @@ No fim de cada sprint, o professor conversa com cada grupo no formato de uma *da
 | 09 e 11/11 | 🔵 online | 📚 prova online, no Multiprova |
 | 16 e 18/11 | 🔵 online | 🔴 cancelada |
 | 23 e 25/11 | 🔵 online (*daily meetings*) | 🔵 online (*daily meetings*) |
-| 30/11 e 02/12 | ⏳ a definir | 📚 reposição online, no Multiprova |
+| 30/11 e 02/12 | ⏳ a definir | — (reposição online em 03 e 04/12) |
 
 ---
 
@@ -151,7 +153,7 @@ Esta é a última sprint: o que for entregue em 30/11 é o produto final do seme
 | 23/11 | Seg | 🎤 | *Daily meetings* da Sprint 2, online pelo Google Meet |
 | 25/11 | Qua | 🎤 | *Daily meetings* da Sprint 2, online pelo Google Meet |
 | 30/11 | Seg | ⏳ | A definir: aula reservada, a ser alocada conforme a demanda. 🚀 **Entrega final, 23:59** |
-| 02/12 | Qua | 📚 | **Prova de reposição** — online, no Multiprova, disponível de 02/12, 10:00, a 03/12, 10:00; 50 minutos a partir do início. Cumulativa, Sprints 0 a 2. Opcional. Sem aula no laboratório |
+| 03/12 | Qui | 📚 | **Prova de reposição** — online, no Multiprova, disponível de 03/12, 10:00, a 04/12, 10:00; 15 questões, 35 minutos a partir do início. Cumulativa, Sprints 0 a 2. Opcional (adiada de 02/12) |
 | 07/12 a 16/12 | — | — | Sem encontro. Divulgação das notas e do retorno escrito no SIGAA |
 
 O que entregar e como é avaliado: [RUBRICAS.md](RUBRICAS.md#sprint-2).

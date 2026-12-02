@@ -138,9 +138,9 @@ Condições: declaração na Sprint 0; produto comum com repositórios vinculado
 | Prova | Data | Conteúdo |
 |-------|------|----------|
 | Prova escrita, obrigatória | 11/11, online (realizada) | Sprints 0 e 1: HTTP, cache, REST, arquitetura de serviços, Clean Architecture, Kotlin/Ktor ou Java/Quarkus, JPA/Exposed, Flyway, testes com Testcontainers, validação e *problem details* |
-| Prova de reposição, opcional | 02/12, online | Cumulativa, Sprints 0 a 2: o conteúdo da prova escrita e mais Go, Protocol Buffers, gRPC e implantação em containers |
+| Prova de reposição, opcional | 03 e 04/12, online | Cumulativa, Sprints 0 a 2: o conteúdo da prova escrita e mais Go, Protocol Buffers, gRPC e implantação em containers |
 
-Ambas são individuais, com questões fechadas, online, no Multiprova. A prova escrita ficou disponível de 11/11, 10:00, a 12/11, 10:00, com 50 minutos a partir do início, para 20 questões (estava prevista presencial, em laboratório; a mudança foi avisada em 10/11). A prova de reposição segue o mesmo formato: disponível de 02/12, 10:00, a 03/12, 10:00, com 50 minutos a partir do início. Depois de iniciada, o cronômetro não pausa: comece com tempo suficiente antes do fim da janela.
+Ambas são individuais, com questões fechadas, online, no Multiprova. A prova escrita ficou disponível de 11/11, 10:00, a 12/11, 10:00, com 50 minutos a partir do início, para 20 questões (estava prevista presencial, em laboratório; a mudança foi avisada em 10/11). A prova de reposição tem 15 questões e fica disponível de 03/12, 10:00, a 04/12, 10:00, com 35 minutos a partir do início (adiada em um dia, por motivo de saúde do professor). Depois de iniciada, o cronômetro não pausa: comece com tempo suficiente antes do fim da janela.
 
 A prova de reposição é aberta a qualquer estudante, inclusive a quem já obteve nota alta na primeira. Ela não substitui automaticamente a nota anterior: **vale a maior das duas**. Quem não comparecer permanece com a nota da primeira prova.
 
